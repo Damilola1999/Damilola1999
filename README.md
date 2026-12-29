@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-# Hi, I'm Joseph Daniel Damilola
+# Hi, I'm Daniel Damilola Joseph
 
 **Full Stack Engineer · Angular, React & Node.js** · Lagos, Nigeria (West Africa Time, UTC+1)
 
